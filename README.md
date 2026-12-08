@@ -97,7 +97,7 @@ The dashboard includes:
 
 The dashboard allows users to explore the accident records through interactive filters and visual summaries.
 
-![Dashboard Preview](dashboard-preview.png.png)
+![Dashboard Preview](dashboard-preview.png)
 
 ## Limitations of the Analysis
 
