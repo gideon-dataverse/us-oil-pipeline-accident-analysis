@@ -97,6 +97,8 @@ The dashboard includes:
 
 The dashboard allows users to explore the accident records through interactive filters and visual summaries.
 
+![Dashboard Preview](dashboard-preview.png.png)
+
 ## Limitations of the Analysis
 
 - **Missing Values:** Some variables contained substantial missing values, particularly public evacuations, fatalities, injuries and intentional release volumes.
